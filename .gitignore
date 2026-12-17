@@ -1,0 +1,8 @@
+dados/
+node_modules/
+*.log
+
+video/
+*.mp4
+*.zip
+.env
