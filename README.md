@@ -17,12 +17,9 @@ Na última curva, você tem um Escudo e o piloto logo atrás carrega um Pulso. V
 
 **Kart na Serra** é um simulador de corridas por turnos desenvolvido em JavaScript com Node.js. A cada trecho, o jogador escolhe uma manobra e decide se usa um item. Três adversários fazem suas escolhas ao mesmo tempo. O jogo resolve os ataques, calcula os tempos e atualiza a classificação no terminal.
 
-## Demonstração
+## 🎬 Demonstração do projeto
 
-[▶ Assistir à corrida no terminal](./video/Grava%C3%A7%C3%A3o%20de%20Tela%202026-12-17%20144838.mp4)
-
-> **Destaque técnico**  
-> A Copa da Serra pode ser interrompida entre dois trechos. Ao reabrir o jogo, o perfil recupera a pista, a classificação, os tempos parciais e os itens de cada piloto.
+https://github.com/user-attachments/assets/0320df38-cd47-4bc7-8cb1-4ee1f03160a8
 
 ## Como jogar
 
